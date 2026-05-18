@@ -1,0 +1,100 @@
+body {
+    background-color: #151b24;
+    color: #d0dae4;
+    font-family: sans-serif;
+    line-height: 2.0;
+    margin: 0 auto;
+}
+
+#back {
+    padding: 20px 4%;
+    background: #1e252ecc;
+}
+
+#anchor-back {
+    color: yellow;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#portf-layout {
+    display: grid;
+    max-width: 1380px;
+    grid-template-columns: 360px 1fr;
+    gap: 36px;
+    padding: 44px 4%;
+    margin: auto;
+}
+
+#profile-side {
+    background-color: #141920;
+    padding: 27px;
+    border-radius: 16px;
+    border: 1px solid #2a2f35;
+    height: fit-content;
+    text-align: center;
+}
+
+#profile-img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    border: 3px solid yellow;
+    object-fit: cover;
+    object-position: 0 80%;
+    margin-bottom: 15px;
+}
+
+.info-slides {
+    background-color: #141920;
+    border: 1px solid #2a2f35;
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 35px;
+}
+
+.progress-bg {
+    background-color: #2a2f35;
+    height: 10px;
+    border-radius: 6px;
+    /* 0px is to level the bars with the title names on top and 25px does finishing touches on spacing out everything in between */
+    margin: 15px 0px 25px;
+}
+
+.filler {
+    background: yellow;
+    height: 100%;
+    border-radius: 6px;
+}
+
+/* I Research how to make sure my webpage also fits perfect on phones for the student who will be viewing and this is what i got */
+@media (max-width: 900px) {
+    #portf-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+.floating-back {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background: #facc15;
+    color: #111827;
+    padding: 12px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    transition: 0.3s ease;
+    z-index: 9999;
+}
+
+.floating-back:hover {
+    background: #ffe066;
+    transform: translateY(-3px) scale(1.05);
+}
+
+.clicked {
+    transform: scale(0.95);
+    transition: 0.15s;
+}

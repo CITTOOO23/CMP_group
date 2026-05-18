@@ -1,0 +1,332 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(#111827);
+    display: flex;
+}
+
+
+.back-btn {
+    color: #facc15 !important;
+    
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 20px;
+    padding: 0;
+    background: none !important;
+
+}
+
+.back-btn:hover {
+    color: #ffe066 !important;
+    text-decoration: underline;
+    background: none !important;
+}
+
+.profile-card {
+    width: 240px;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    background: #111827;
+    backdrop-filter: blur(14px);
+    color: #f7f7f7;
+    box-shadow:
+        -8px -8px 16px rgba(255, 255, 255, 0.05),
+        8px 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 3px solid #facc15;
+    margin-bottom: 15px;
+}
+
+.profile-name {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: #facc15;
+}
+
+
+.profile-role {
+    margin: 6px 0 0;
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+
+.profile-college {
+    margin: 2px 0 0;
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+
+
+
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: #111827;
+    backdrop-filter: blur(12px);
+    padding: 25px;
+    box-sizing: border-box;
+    color: #facc15;
+    margin-top:80px
+}
+
+.sidebar h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #111827;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.sidebar a.active {
+    background: #facc15;
+    color: #111827;
+}
+
+/* Main content */
+.content {
+    flex: 1;
+    padding: 40px;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(18px);
+    padding: 30px;
+    border-radius: 18px;
+    color: #f3f4f6;
+    box-shadow:
+        -10px -10px 20px rgba(255, 255, 255, 0.05),
+        10px 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+
+label,
+h1 {
+    margin-top: 12px;
+    display: block;
+    font-weight: 600;
+    color: #facc15;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #475569;
+    background: #111827;
+    color: #ffffff;
+}
+
+
+
+textarea {
+    height: 80px;
+}
+
+/* Skills progress bars */
+.skill {
+    margin-top: 15px;
+}
+
+.skill span {
+    font-size: 14px;
+}
+
+.bar {
+    width: 100%;
+    height: 10px;
+    background: #334155;
+    border-radius: 6px;
+    margin-top: 4px;
+}
+
+.bar div {
+    height: 100%;
+    background: #facc15;
+    border-radius: 6px;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #475569;
+    background: #111827;
+    color: #f3f4f6;
+    font-size: 15px;
+}
+
+.cmp128-logo {
+    width: 140px;
+    height: 140px;
+    
+    margin-top: 30px;
+    margin-right:30px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #ffffff33, #0f172a 70%);
+    border: 3px solid #facc15;
+    display: flex;
+    align-items: center;
+    text-align:center;
+    justify-content: center;
+    color: #facc15;
+    font-family: "Segoe UI", sans-serif;
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-size: 27px;
+    text-shadow: 0 0 8px #000;
+    box-shadow:
+        -6px -6px 12px rgba(255, 255, 255, 0.08),
+        8px 8px 18px rgba(0, 0, 0, 0.8);
+}
+
+
+
+.progress-section {
+    width: 100%;
+    padding: 20px;
+    border-radius: 18px;
+    background: #111827;
+    backdrop-filter: blur(14px);
+    color: #ffffff;
+    box-shadow:
+        -6px -6px 12px rgba(255, 255, 255, 0.05),
+        8px 8px 16px rgba(0, 0, 0, 0.4);
+    margin-top: 20px;
+}
+
+.progress-section h2 {
+    color: #facc15;
+    margin-bottom: 12px;
+}
+
+.progress-section p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.team-container {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.member-card {
+    width: 220px;
+    padding: 20px;
+    border-radius: 18px;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(14px);
+
+    color: #f3f4f6;
+    box-shadow:
+        -6px -6px 12px rgba(255, 255, 255, 0.05),
+        8px 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+
+.member-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #facc15;
+    margin-bottom: 12px;
+}
+
+.member-name {
+    font-size: 20px;
+    font-weight: 700;
+    color: #facc15;
+    margin: 5px 0;
+}
+
+.member-role {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 15px;
+}
+
+.profile-btn {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #facc15;
+    color: #111827;
+    font-weight: 600;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.profile-btn:hover {
+    background: #ffe066;
+}
+
+.contact-email {
+    display: block;
+    text-decoration: none;
+    color: #facc15;
+    font-size: 20px;
+}
+
+@media (max-width: 900px) {
+    body {
+        grid-template-columns: 1fr;
+    }
+}
+
+.floating-back {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background: #facc15;
+    color: #111827;
+    padding: 12px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    transition: 0.3s ease;
+    z-index: 9999;
+}
+
+.floating-back:hover {
+    background: #ffe066;
+    transform: translateY(-3px) scale(1.05);
+}
+
+.clicked {
+    transform: scale(0.95);
+    transition: 0.15s;
+}
+
